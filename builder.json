@@ -1,0 +1,20 @@
+{
+  "project": "SU_Student_Resident_Portal_iOS",
+  "platform": "ios",
+  "github": {
+    "owner": "Im-batman07",
+    "repo": "SU_Student_Resident_Portal_iOS"
+  },
+  "provider": "github",
+  "codemagic": {},
+  "bitrise": {},
+  "ios": {
+    "bundleId": "in.swaminarayanuniversity.studentportal"
+  },
+  "flutter": {
+    "watch": {}
+  },
+  "reactNative": {},
+  "kmp": {},
+  "mobai": {}
+}
